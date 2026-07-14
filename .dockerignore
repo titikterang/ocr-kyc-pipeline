@@ -1,0 +1,31 @@
+.git
+.github
+.vscode
+.idea
+.dbmate
+.sql
+vendor/
+node_modules/
+
+# N1/N26: never ship local secrets into build context (use env / mounted config in runtime)
+config.json
+config.local.json
+config.prod.json
+config.*.local.json
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+*.md
+!README.md
+
+# Large/binary noise
+.png
+.jpg
+.jpeg
+payload/
+files/debug/
+files/uploads/
+testdata/
